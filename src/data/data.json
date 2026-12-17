@@ -7,9 +7,9 @@
       "name": "Meu",
       "links": [
         { "name": "Reddit", "link": "https://reddit.com" },
-        { "name": "GitHub", "link": "https://reddit.com" },
-        { "name": "vazio", "link": "https://bsky.app" },
-        { "name": "vazio", "link": "https://twitter.com" }
+        { "name": "GitHub", "link": "https://github.com/" },
+        { "name": "Gmail", "link": "https://mail.google.com/mail/u/0/" },
+        { "name": "vazio", "link": "com" }
       ]
     },
     {
@@ -35,7 +35,7 @@
       "links": [
         { "name": "Claude", "link": "https://claude.ai"},
         { "name": "ChatGPT", "link": "https://chat.com"},
-        { "name": "Gemini", "link": "https://gemini.google.com"}
+        { "name": "Gemini", "link": "https://gemini.google.com"},
         { "name": "Notebook", "link": "https://notebook.google.com"}
       ]
     }
