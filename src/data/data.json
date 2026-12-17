@@ -1,53 +1,41 @@
 {
   "twelveHourClock": false,
   "showSeconds": false,
-  "theme": "gruvbox-dark",
+  "theme": "nord-dark",
   "collections": [
     {
-      "name": "Social",
+      "name": "Meu",
       "links": [
-        { "name": "Instagram", "link": "https://instagram.com" },
         { "name": "Reddit", "link": "https://reddit.com" },
-        { "name": "Bluesky", "link": "https://bsky.app" },
-        { "name": "Twitter", "link": "https://twitter.com" }
+        { "name": "GitHub", "link": "https://reddit.com" },
+        { "name": "vazio", "link": "https://bsky.app" },
+        { "name": "vazio", "link": "https://twitter.com" }
       ]
     },
     {
       "name": "Work",
       "links": [
-        { "name": "GitHub", "link": "https://github.com" },
-        { "name": "Hackatime", "link": "https://hackatime.hackclub.com" },
-        { "name": "HCB", "link": "https://hcb.hackclub.com" },
-        { "name": "HC Auth", "link": "https://auth.hackclub.com" }
+        { "name": "Contmatic", "link": "https://web.contmatic.com.br/login" },
+        { "name": "FGTS", "link": "https://fgtsdigital.sistema.gov.br/" },
+        { "name": "Ecac", "link": "https://cav.receita.fazenda.gov.br/ecac/#" },
+        { "name": "vazio", "link": "com" }
       ]
     },
     {
-      "name": "Videos",
+      "name": "Jogos",
       "links": [
-        { "name": "YouTube", "link": "https://youtube.com" },
-        { "name": "Twitch", "link": "https://twitch.tv" },
-        { "name": "FMHY", "link": "https://fmhy.net" }
+        { "name": "GPRO", "link": "https://app.gpro.net" },
+        { "name": "GPRO Calc", "link": "https://gprocalc.com/" },
+        { "name": "rasenregent", "link": "https://app.rasenregent.de/posteingang" },
+        { "name": "Lichess", "link": "https://lichess.org/" }
       ]
     },
     {
-      "name": "Chatbots",
+      "name": "IA",
       "links": [
-        {
-          "name": "Claude",
-          "link": "https://claude.ai"
-        },
-        {
-          "name": "ChatGPT",
-          "link": "https://chat.com"
-        },
-        {
-          "name": "Gemini",
-          "link": "https://gemini.google.com"
-        },
-        {
-          "name": "DeepSeek",
-          "link": "https://chat.deepseek.com"
-        }
+        { "name": "Claude", "link": "https://claude.ai"},
+        { "name": "ChatGPT", "link": "https://chat.com"},
+        { "name": "Gemini", "link": "https://gemini.google.com"}
       ]
     }
   ]
