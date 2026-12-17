@@ -36,6 +36,7 @@
         { "name": "Claude", "link": "https://claude.ai"},
         { "name": "ChatGPT", "link": "https://chat.com"},
         { "name": "Gemini", "link": "https://gemini.google.com"}
+        { "name": "Notebook", "link": "https://notebook.google.com"}
       ]
     }
   ]
